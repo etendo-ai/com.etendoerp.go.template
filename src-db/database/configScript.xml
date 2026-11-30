@@ -22,4 +22,8 @@
       <oldValue><![CDATA[10]]></oldValue>
       <newValue><![CDATA[19]]></newValue>
     </columnDataChange>
+    <columnDataChange tablename="AD_TABLE" columnname="ACCESSLEVEL" pkRow="800193">
+      <oldValue><![CDATA[3]]></oldValue>
+      <newValue><![CDATA[6]]></newValue>
+    </columnDataChange>
   </vector>
