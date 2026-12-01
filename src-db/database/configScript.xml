@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+  <vector>
+    <versionInfo version="26.2.5"/>
+    <removeIndexChange tableName="AD_CLIENT" indexName="AD_CLIENT_NAME">
+      <index name="AD_CLIENT_NAME" unique="true">
+        <index-column name="NAME"/>
+      </index>
+    </removeIndexChange>
+    <columnDataChange tablename="AD_COLUMN" columnname="AD_REFERENCE_ID" pkRow="453">
+      <oldValue><![CDATA[15]]></oldValue>
+      <newValue><![CDATA[16]]></newValue>
+    </columnDataChange>
+    <columnDataChange tablename="AD_COLUMN" columnname="FIELDLENGTH" pkRow="453">
+      <oldValue><![CDATA[10]]></oldValue>
+      <newValue><![CDATA[19]]></newValue>
+    </columnDataChange>
+    <columnDataChange tablename="AD_COLUMN" columnname="AD_REFERENCE_ID" pkRow="454">
+      <oldValue><![CDATA[15]]></oldValue>
+      <newValue><![CDATA[16]]></newValue>
+    </columnDataChange>
+    <columnDataChange tablename="AD_COLUMN" columnname="FIELDLENGTH" pkRow="454">
+      <oldValue><![CDATA[10]]></oldValue>
+      <newValue><![CDATA[19]]></newValue>
+    </columnDataChange>
+    <columnDataChange tablename="AD_TABLE" columnname="ACCESSLEVEL" pkRow="800193">
+      <oldValue><![CDATA[3]]></oldValue>
+      <newValue><![CDATA[6]]></newValue>
+    </columnDataChange>
+  </vector>
